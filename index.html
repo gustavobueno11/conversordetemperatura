@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1 class="titulo">Conversor de Temperatura °C para °F</h1>
+    </header>
+    <main>
+      <div class="conteudo">
+        <input id="input" type="number" />
+        <button id="btn">Converter</button>
+        <p id="resultado">Resultado</p>
+      </div>
+    </main>
+    <script>
+      let input = document.getElementById("input");
+      let btn = document.getElementById("btn");
+      let resultado = document.getElementById("resultado");
+
+      btn.addEventListener("click", () => {
+        let numeroConvertido = Number(input.value);
+        let fahrenheit = (numeroConvertido * 1.8) + 32;
+        resultado.textContent = `${numeroConvertido} °C equivalem a ${fahrenheit} °F`;
+      });
+    </script>
+  </body>
+</html>
